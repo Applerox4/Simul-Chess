@@ -1,0 +1,8 @@
+.venv/
+.venv-linux/
+build/
+dist/
+__pycache__/
+*.spec
+crash_log.txt
+Chess-linux-*.tar.gz
